@@ -1,1 +1,1 @@
-https://github.com/capanp/mdx2blender/releases
+Copy the following files from the Warcraft 3 directory and place them in the “./w3files/” directory.

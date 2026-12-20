@@ -2,7 +2,7 @@
 
 Fast, standalone **Warcraft III / DotA 1 (`.mdx` + `.blp`) to glTF 2.0 (`.glb`)** converter with a Linear-inspired monochrome GUI and one-click **Send to Blender** support — built for **Blender 4.x / 5.x** with zero Blender add-ons required.
 
-<img width="813" height="727" alt="image" src="https://github.com/user-attachments/assets/aa83df19-8385-4f02-9b3e-1e7706ea25fc" />
+<img width="500" height="420" alt="image" src="https://github.com/user-attachments/assets/aa83df19-8385-4f02-9b3e-1e7706ea25fc" />
 
 ## Features
 
